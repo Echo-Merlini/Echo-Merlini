@@ -25,7 +25,7 @@ Most of what I do is standards work in the open: Ethereum ERCs, conformance vect
 
 ### How I work
 
-| | |
+| Principle | In practice |
 |---|---|
 | 🔁 **Recompute before agreeing** | A finding comes with the commit it was read at, the command, and what it does *not* show. |
 | 🧪 **Prove the check can fail** | A test that stays green when its rule is removed isn't a test, so I run mutants against the vectors I write. |
